@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register Form</title>
+    <link rel="stylesheet" href="register.css">
+    <script src="register.js" defer></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration</h2>
+
+    <form onsubmit="return validateForm()">
+
+        <input type="text" id="username" placeholder="Username">
+        <p class="error" id="uError"></p>
+
+        <input type="text" id="phone" placeholder="Mobile Number">
+        <p class="error" id="pError"></p>
+
+        <input type="text" id="email" placeholder="Email">
+        <p class="error" id="eError"></p>
+
+        <input type="password" id="password" placeholder="Password">
+        <p class="error" id="passError"></p>
+
+        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+        <p class="error" id="cError"></p>
+
+        <button type="submit">Submit</button>
+
+        <p id="success"></p>
+
+    </form>
+
+</div>
+
+</body>
+</html>
