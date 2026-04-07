@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  text-align: center;
+}
+
+/* Header */
+.header {
+  background: #282c34;
+  color: white;
+  padding: 20px;
+}
+
+/* Cards */
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px;
+}
+
+.card {
+  background: #faf9fbdc;
+  padding: 20px;
+  width: 150px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+/* Footer */
+.footer {
+  margin-top: 40px;
+  padding: 10px;
+  background: #222;
+  color: white;
+}
